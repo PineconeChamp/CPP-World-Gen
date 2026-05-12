@@ -1,0 +1,9 @@
+g++ main.cpp \
+  -Ithird_party/FastNoise2/include \
+  -Lthird_party/FastNoise2/lib \
+  -lFastNoise2 \
+  -o mygame
+
+
+
+g++ $(CFLAGS) -o a.out *.cpp $(LDFLAGS)
